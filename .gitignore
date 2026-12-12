@@ -1,0 +1,12 @@
+reference/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+*.las
+*.laz
+*.e57
+*.ply
+!backend/tests/data/**
